@@ -4,8 +4,8 @@ Filled icons drawn to match [Lucide](https://lucide.dev): the same names, the sa
 
 ![The same interface with Lucide's line icons on the left and Lucide Filled on the right](docs/compare.png)
 
-- **712 filled icons**, each drawn by hand, with 2-unit gaps that stay clear at small sizes.
-- **32 icons Lucide does not have**, mostly for finance (`ipo`, `etf`, `bull`, `bear`, `northbound`), both filled and as lines.
+- **774 filled icons**, each drawn by hand, with 2-unit gaps that stay clear at small sizes.
+- **57 icons Lucide does not have**, mostly for finance and AI (`ipo`, `etf`, `bull`, `ai`, `bot-search`), both filled and as lines.
 - One color: every icon is drawn in `currentColor`.
 
 Lucide's icons with no area to fill, such as arrows and check marks, are not included. Use Lucide's own.
@@ -14,8 +14,8 @@ Lucide's icons with no area to fill, such as arrows and check marks, are not inc
 
 | Path | Icons | |
 | --- | ---: | --- |
-| `svg/filled/` | 712 | The filled icons |
-| `svg/line/` | 32 | Line versions of the icons Lucide does not have |
+| `svg/filled/` | 774 | The filled icons |
+| `svg/line/` | 57 | Line versions of the icons Lucide does not have |
 | `aliases.json` | | Lucide's old names, each with its current name |
 
 Each [release](https://github.com/JonyLab/lucide-filled/releases) has these files in one archive.

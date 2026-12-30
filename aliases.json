@@ -50,6 +50,7 @@
   "file-question": "file-question-mark",
   "file-video": "file-play",
   "file-warning": "file-exclamation-point",
+  "file-x-2": "file-x-corner",
   "filter": "funnel",
   "filter-x": "funnel-x",
   "folder-cog-2": "folder-cog",
@@ -125,6 +126,7 @@
   "users-2": "users-round",
   "verified": "badge-check",
   "wallet-2": "wallet-minimal",
+  "wand-2": "wand-sparkles",
   "x-circle": "circle-x",
   "x-octagon": "octagon-x",
   "x-square": "square-x"
