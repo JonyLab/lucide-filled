@@ -2,6 +2,8 @@
 
 Filled icons drawn to match [Lucide](https://lucide.dev): the same names, the same 24×24 grid, so both can be used in one interface.
 
+**[Browse all icons at lucide-filled.pages.dev](https://lucide-filled.pages.dev)**
+
 ![The same interface with Lucide's line icons on the left and Lucide Filled on the right](docs/compare.png)
 
 - **951 filled icons**, each drawn by hand, with 2-unit gaps that stay clear at small sizes.
